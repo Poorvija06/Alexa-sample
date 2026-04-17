@@ -1,0 +1,13 @@
+﻿__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+*.dll
+*.log
+build/
+dist/
+*.egg-info/
+.env
+*.wav
+*.mp3
